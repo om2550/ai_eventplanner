@@ -1,0 +1,22 @@
+# Illustrative Reference Document: Event Planning Fundamentals
+# Category: event_planning
+# Notice: For reference and architectural demonstration only. Not real vendor contracts or binding commitments.
+
+[Overview and Core Principles]
+Successful event planning requires establishing five foundational pillars: purpose, audience, budget, timeline, and logistics. Every decision—from theme selection to catering—should align with the overarching event purpose. For personal celebrations (weddings, birthdays, anniversaries), emotional resonance and guest comfort take priority. For corporate events (conferences, workshops, product launches), branding, punctual scheduling, and technological readiness are paramount.
+
+[Guest Capacity and Space Planning]
+1. Seated banquet style: Allocate 2.5 to 3.0 square meters per guest to accommodate tables, chairs, and service pathways.
+2. Standing cocktail reception: Allocate 1.0 to 1.5 square meters per guest for comfortable mingling.
+3. Theater or conference style: Allocate 1.2 to 1.8 square meters per guest including center aisle allowances.
+4. Always designate clear ingress and egress routes, accessibility ramps for guests with disabilities, and separate vendor loading zones.
+
+[Theme and Concept Selection]
+- Choose a central conceptual motif that reflects the guest of honor's personality or the organization's mission.
+- Maintain cohesion: ensure the color palette, invitations, floral arrangements, background music, and culinary offerings follow the same aesthetic thread.
+- Avoid over-thematic clutter. A cohesive three-to-four-color palette paired with high-quality ambient lighting creates a more sophisticated experience than excessive literal props.
+
+[Risk Management and Contingencies]
+- Rain and weather contingency: For all outdoor events, secure a tenting deposit or confirm indoor backup space at least 72 hours prior.
+- Power redundancy: Large sound systems, live entertainment, and intensive kitchen equipment require dedicated electrical circuits or backup generators.
+- Medical and safety: Maintain a fully stocked first-aid kit, identify emergency exits, and ensure security personnel are briefed on emergency protocols.

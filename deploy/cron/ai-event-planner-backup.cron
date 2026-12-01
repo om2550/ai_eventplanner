@@ -1,0 +1,6 @@
+# Run WAL-safe SQLite backup every 6 hours, verify integrity, prune >30d, and replicate off-host.
+# Install with: crontab -u appuser deploy/cron/ai-event-planner-backup.cron
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+0 */6 * * * /opt/ai-event-planner/deploy/scripts/backup_and_replicate.sh >> /opt/ai-event-planner/data/logs/backup.log 2>&1

@@ -1,0 +1,30 @@
+# Illustrative Reference Document: Event Timeline, Milestones, and Master Checklist
+# Category: event_checklists
+# Notice: For reference and architectural demonstration only. Timing benchmarks serve as general project planning guidelines.
+
+[Master Event Timeline Benchmarks]
+- 8 to 12 Weeks Prior:
+  * Finalize event date, conceptual theme, guest list count, and approved budget envelope.
+  * Research, inspect, and confirm the venue booking with signed contract.
+  * Secure key primary vendors: caterer, decorator, and lead photographer.
+
+- 4 to 6 Weeks Prior:
+  * Dispatch formal invitations with a clear RSVP deadline (set 2 weeks before the event).
+  * Confirm dietary requirements and allergy profiles from initial responses.
+  * Plan run-of-show schedule: arrival, welcome, keynotes/toasts, meal service, entertainment, departure.
+
+- 2 Weeks Prior:
+  * Lock final guaranteed guest count with caterer and venue team.
+  * Finalize seating chart, escort cards, and printed day-of signage.
+  * Conduct technical walk-through with AV engineer to test microphones, lighting cues, and playlists.
+
+- 48 Hours Prior:
+  * Confirm load-in times, parking passes, and contact sheets with all vendors.
+  * Pack event emergency kit: tape, scissors, sewing kit, stain remover, phone chargers, pain relievers.
+  * Check weather forecast and activate rain tenting protocols if probability exceeds 30%.
+
+[Day-of Execution Checkpoints]
+- Morning T-minus 4 Hours: Venue opens for vendor setup. Coordinator checks floral delivery, chair placement, and linen cleanliness.
+- T-minus 2 Hours: Sound checks completed. Background music operational at low volume. Restrooms stocked.
+- T-minus 30 Minutes: Welcome drink stations ready. Staff in position. Doors open.
+- Post-Event: Supervise vendor strike, verify lost-and-found items, and settle vendor final disbursements.

@@ -1,0 +1,20 @@
+[Unit]
+Description=AI-Enhanced Smart Event Planner — FastAPI Backend
+After=network.target
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+WorkingDirectory=/opt/ai-event-planner
+EnvironmentFile=/opt/ai-event-planner/.env
+Environment=APP_ENV=production
+# Single worker (--workers 1) is required for SQLite WAL single-writer harmony and in-memory rate limits
+ExecStart=/opt/ai-event-planner/.venv/bin/python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

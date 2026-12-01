@@ -1,0 +1,29 @@
+# Illustrative Reference Document: Catering and Culinary Planning Guide
+# Category: catering
+# Notice: For reference and architectural demonstration only. Does not quote specific caterer fees or vendor agreements.
+
+[Service Styles and Portions]
+1. Buffet Service:
+   - High guest engagement, suitable for diverse culinary preferences.
+   - Recommended setup: 1 double-sided buffet line for every 75-100 guests to minimize queue times.
+   - Portions: typically require 10-15% surplus food compared to plated meals to ensure late diners receive full selection.
+
+2. Plated (Sit-Down) Service:
+   - Elegant, formal pacing; ideal for galas, traditional wedding dinners, and corporate award ceremonies.
+   - Staffing ratio: 1 server per 10-12 guests, plus dedicated beverage runners.
+   - Requires pre-event meal selection and coordinated place cards indicating dietary choices.
+
+3. Cocktail & Canapés Reception:
+   - Pre-dinner reception: 4 to 6 bites per guest over 1 to 1.5 hours.
+   - Standalone evening cocktail party: 10 to 14 substantial bites per guest over 3 to 4 hours.
+   - Include both hot and cold items, plus hand-held mini desserts.
+
+[Dietary Management and Allergen Protocols]
+- Always provide separate, clearly labeled stations or plates for: Vegetarian, Vegan, Gluten-Free, Nut-Free, Halal, and Kosher requirements.
+- Standard guideline: expect 15-20% of guest count to request vegetarian or vegan options; 5-10% to have medical dietary restrictions.
+- Ensure culinary team observes strict cross-contamination prevention in prep and plating areas.
+
+[Beverage Estimations]
+- Standard consumption formula: 2 drinks per guest for the first hour, 1 drink per guest for each subsequent hour.
+- Ratio for mixed gatherings: 50% wine, 30% beer, 20% spirits and soft mocktails.
+- Non-alcoholic options: Provide infused sparkling water, artisan teas, and seasonal mocktails so non-drinkers feel equally welcomed.

@@ -1,0 +1,16 @@
+"""RAG (Retrieval-Augmented Generation) package for AI Event Planner."""
+from rag.config import (
+    GEMINI_EMBEDDING_MODEL,
+    CHROMA_PERSIST_DIRECTORY,
+    CHROMA_COLLECTION_NAME,
+    EMBEDDING_DIMENSION,
+    SUPPORTED_CATEGORIES,
+)
+
+__all__ = [
+    "GEMINI_EMBEDDING_MODEL",
+    "CHROMA_PERSIST_DIRECTORY",
+    "CHROMA_COLLECTION_NAME",
+    "EMBEDDING_DIMENSION",
+    "SUPPORTED_CATEGORIES",
+]

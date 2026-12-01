@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+ body{font:14px system-ui,sans-serif;margin:0;color:#26352f}button{border:0;border-radius:8px;padding:10px 14px;background:#315c55;color:#fff;font-weight:600;cursor:pointer}button:disabled{opacity:.65;cursor:wait}#status{margin-left:10px;color:#53635d}
+</style>
+</head>
+<body>
+<button id="locate" type="button">Use My Current Location</button><span id="status" role="status" aria-live="polite">Your browser will ask only after you choose this button.</span>
+<script>
+(function(){
+  const send=(type, data={})=>window.parent.postMessage({isStreamlitMessage:true,type,...data},"*");
+  const button=document.getElementById("locate");
+  const status=document.getElementById("status");
+  send("streamlit:componentReady",{apiVersion:1});
+  send("streamlit:setFrameHeight",{height:72});
+  button.addEventListener("click",()=>{
+    if(!navigator.geolocation){status.textContent="This browser does not support location.";return;}
+    button.disabled=true;status.textContent="Waiting for browser permission and location…";
+    navigator.geolocation.getCurrentPosition(
+      (position)=>{
+        const result={status:"ok",latitude:position.coords.latitude,longitude:position.coords.longitude,timestamp:Date.now()};
+        status.textContent="Location received for this session.";
+        send("streamlit:setComponentValue",{value:result,dataType:"json"});button.disabled=false;
+      },
+      (error)=>{
+        const messages={1:"Location permission was denied. You can still enter a location manually.",2:"Your location is unavailable. You can still enter a location manually.",3:"Location request timed out. You can still enter a location manually."};
+        const result={status:"error",message:messages[error.code]||"Could not read location. You can still enter it manually.",timestamp:Date.now()};
+        status.textContent=result.message;
+        send("streamlit:setComponentValue",{value:result,dataType:"json"});button.disabled=false;
+      },
+      {enableHighAccuracy:false,timeout:12000,maximumAge:60000}
+    );
+  });
+})();
+</script>
+</body>
+</html>

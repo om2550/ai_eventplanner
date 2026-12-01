@@ -1,0 +1,26 @@
+# Illustrative Reference Document: Venue Selection and Inspection Guidelines
+# Category: venue_information
+# Notice: For reference and architectural demonstration only. Does not contain real vendor prices or specific venue availability.
+
+[Venue Evaluation Criteria]
+Selecting an optimal venue involves evaluating four critical dimensions: location accessibility, capacity limits, infrastructure readiness, and contractual policies.
+
+1. Accessibility & Parking:
+   - Verify proximity to major arterial roads, public transit, and airport hubs for out-of-town guests.
+   - Parking ratio: aim for 1 parking spot per 2.5 guests for social events, or arrange dedicated valet and shuttle services.
+   - Ensure the entrance and restrooms are wheelchair-accessible with step-free entryways.
+
+2. Acoustics and Sound Control:
+   - Hard surfaces (polished concrete, large glass panes, metal ceilings) amplify echo and reduce speech clarity.
+   - Venues with acoustic paneling, carpeting, or drapery are superior for speeches, presentations, and acoustic performances.
+   - Check local municipal sound curfew laws (often 10:00 PM for outdoor zones).
+
+3. Technical Infrastructure:
+   - Check dedicated electrical capacity: minimum 32A three-phase supply for major audio-visual and stage lighting setups.
+   - High-speed symmetric Wi-Fi for live streaming or corporate conferences.
+   - Climate control: check HVAC cooling tons relative to maximum summer occupancy.
+
+4. Contractual Clauses to Scrutinize:
+   - Cancellation and force majeure terms: refund tiers based on notice window.
+   - Outside vendor policies: corkage fees, vendor buyout penalties, or mandatory exclusive vendor lists.
+   - Setup and teardown hours: confirm whether load-in time is included in the base booking fee or billed hourly.

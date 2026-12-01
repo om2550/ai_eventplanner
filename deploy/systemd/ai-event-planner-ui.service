@@ -1,0 +1,20 @@
+[Unit]
+Description=AI-Enhanced Smart Event Planner — Streamlit Frontend
+After=network.target ai-event-planner-api.service
+Wants=ai-event-planner-api.service
+
+[Service]
+Type=simple
+User=appuser
+Group=appuser
+WorkingDirectory=/opt/ai-event-planner
+EnvironmentFile=/opt/ai-event-planner/.env
+Environment=APP_ENV=production
+ExecStart=/opt/ai-event-planner/.venv/bin/streamlit run main.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --server.enableCORS true --server.enableXsrfProtection true
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
